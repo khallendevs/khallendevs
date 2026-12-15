@@ -4,9 +4,8 @@
 
 ### K Dev — desenvolvedor brasileiro
 
-Construo produtos digitais interligados: pagamentos, bots, armazenamento,
-música e comunidades — com segurança desde o desenvolvimento e experiência
-pensada para celular e computador.
+Construo produtos digitais com segurança desde o desenvolvimento e
+experiência pensada para celular e computador.
 
 [![Telegram](https://img.shields.io/badge/Telegram-@khallen-111827?style=for-the-badge&logo=telegram&logoColor=2AABEE)](https://t.me/khallen)
 [![GitHub](https://img.shields.io/badge/GitHub-khallendevs-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/khallendevs)
@@ -17,24 +16,11 @@ pensada para celular e computador.
 
 ## Sobre
 
-Sou desenvolvedor brasileiro e trabalho de ponta a ponta nos meus próprios
-produtos: arquitetura, backend, aplicativos, interfaces e operação. Os
-projetos abaixo formam um ecossistema conectado, em que a camada de
-pagamentos atende os demais serviços e cada produto tem identidade e
-experiência próprias.
+Sou desenvolvedor brasileiro e trabalho de ponta a ponta em produtos
+digitais: arquitetura, backend, aplicativos, interfaces e operação.
 
 Meu foco é software prático e bem acabado — seguro por construção, rápido de
 usar e organizado para evoluir sem retrabalho.
-
-## Projetos
-
-| Projeto | O que é | Acesso |
-|---|---|---|
-| **CreCoin Network (CCN)** | Plataforma de pagamentos digitais e checkout CCN Pay para produtos e serviços online, com token na rede Polygon | [crecoin.network](https://crecoin.network) |
-| **KModular** | Construtor de bots do Telegram: menus, formulários, lojas, comunidades e vendas, com painel web e Mini App | [bot.onicronstudio.sbs](https://bot.onicronstudio.sbs) |
-| **Onicron Drive** | Armazenamento em nuvem com pastas, busca, prévia, compartilhamento e venda de arquivos | [drive.onicronstudio.sbs](https://drive.onicronstudio.sbs) |
-| **Onicron Music** | Aplicativo Android de música com biblioteca, playlists e importação de coleções | — |
-| **Onicron Forum** | Plataforma de comunidade e fórum com temas claro e escuro e autenticação em duas etapas | [forum.onicronstudio.sbs](https://forum.onicronstudio.sbs) |
 
 ## Stack
 
@@ -66,7 +52,6 @@ usar e organizado para evoluir sem retrabalho.
 ## Princípios
 
 - **Segurança desde o desenvolvimento** — não como etapa final.
-- **Produtos que se conectam** — pagamentos, bots, arquivos e comunidade trabalhando juntos.
 - **Experiência completa** — funcionar bem é o mínimo; a interface também precisa ser clara e agradável.
 - **Evolução contínua** — versões testadas, atualizações organizadas e correções com regra para não repetir o erro.
 
